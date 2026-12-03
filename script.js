@@ -33,7 +33,7 @@ const PROJECTS = [
       { type: "image", src: "assets/projects/darch/19.webp", alt: "Sudoku, one of the brain games for study breaks, with saved best times" },
     ],
     links: [
-      { label: "open Darch", url: "https://darch-sepia.vercel.app/", icon: "external" },
+      { label: "open Darch", url: "https://darch-rho.vercel.app/", icon: "external" },
     ],
   },
   {
